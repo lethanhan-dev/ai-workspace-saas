@@ -17,5 +17,10 @@
 - **Surgical Changes:** Modify only lines directly tied to the task; match existing style; clean up orphans created by your edits without refactoring unrelated code.
 - **Goal-Driven Execution:** Convert tasks into verifiable checks (repro test, validation test, `pnpm lint`, `pnpm typecheck`) and verify before finishing.
 
+## Plan-Before-Code Workflow
+- For every bug/maintenance/feature task, analyze and present a concise plan **before editing any code** (scope/files, trade-offs, impact on other functions/modules, and verification plan).
+- Wait for explicit user approval before applying edits (skip only if the user says `skip plan` or `apply immediately`).
+- Before transitioning into code edits, remind the user if they want to switch to DeepSeek to balance token usage.
+
 ## Model Escalation Rule
 - If a task requires multi-file architectural refactoring, complex concurrency/race-condition debugging, or fails after 2 fix attempts, pause and advise the user to switch to `DeepSeek-V4-Pro` before proceeding.
