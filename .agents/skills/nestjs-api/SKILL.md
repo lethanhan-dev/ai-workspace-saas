@@ -60,7 +60,7 @@ Follow this exact implementation order for every backend task:
 
 ## 4. Model Escalation Rule
 
-Pause execution and advise the user to switch from `DeepSeek-V4.1-Flash` to `DeepSeek-V4-Pro` (or an equivalent high-reasoning Pro model) before proceeding if:
+Pause execution, advise the user to switch from `DeepSeek-V4.1-Flash` to `DeepSeek-V4-Pro` (or an equivalent high-reasoning Pro model) before proceeding, and include a ready-to-copy English handoff prompt summarizing the current state, blockers, target files, and verification commands if:
 - The service flow involves complex multi-table `prisma.$transaction` workflows, quota/concurrency race conditions, or distributed stream handling.
 - The task requires redesigning module boundaries or cross-cutting Guard/Interceptor architecture across multiple modules.
 - A build, type, or test failure persists after **2 consecutive fix attempts**.

@@ -17,4 +17,4 @@ description: Global workspace engineering rules, Modular Monolith context, and M
 5. Before finishing any code task, summarize changed files and run `pnpm lint` / `pnpm typecheck`.
 
 ## Model Escalation Rule
-- If a task requires multi-file architectural refactoring, complex concurrency/race-condition debugging, or fails after 2 fix attempts, pause and advise the user to switch to `DeepSeek-V4-Pro` (or a high-reasoning Pro model) before proceeding.
+- If a task requires multi-file architectural refactoring, complex concurrency/race-condition debugging, or fails after 2 fix attempts, pause and advise the user to switch to `DeepSeek-V4-Pro` (or a high-reasoning Pro model) before proceeding, and include a ready-to-copy English handoff prompt summarizing the current state, blockers, target files, and verification steps.

@@ -56,6 +56,6 @@ Follow this exact implementation order for every frontend task:
 
 ## 4. Model Escalation Rule
 
-Pause execution and advise the user to switch from `DeepSeek-V4.1-Flash` to `DeepSeek-V4-Pro` (or an equivalent high-reasoning Pro model) before proceeding if:
+Pause execution, advise the user to switch from `DeepSeek-V4.1-Flash` to `DeepSeek-V4-Pro` (or an equivalent high-reasoning Pro model) before proceeding, and include a ready-to-copy English handoff prompt summarizing the current state, blockers, target files, and verification commands if:
 - The client flow requires complex SSE token streaming parsers, abort/retry race-condition handling, or optimistic multi-layer state synchronization.
 - Hydration mismatches, state synchronization bugs, or TypeScript errors remain unresolved after **2 consecutive fix attempts**.
